@@ -139,6 +139,7 @@
   <project path="system/media" name="system_media" groups="pdk" remote="evo" />
   <project path="system/memory/libmeminfo" name="system_memory_libmeminfo" groups="pdk" remote="evo" />
   <project path="system/netd" name="system_netd" groups="pdk" remote="evo" />  
+  <project path="system/security" name="system_security" groups="pdk" remote="evo" />
   <project path="system/sepolicy" name="system_sepolicy" groups="pdk" remote="evo" />
   <project path="system/update_engine" name="system_update_engine" groups="pdk" remote="evo" />
   <project path="system/vold" name="system_vold" groups="pdk" remote="evo" />
